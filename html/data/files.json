@@ -1,0 +1,230 @@
+{
+    "images": [
+        {
+            "name": "Arc_de_Triomphe.jpg",
+            "url": "/bestanden/images/Arc_de_Triomphe.jpg",
+            "type": "images",
+            "size": 165016,
+            "formattedSize": "161.1 KB"
+        },
+        {
+            "name": "Centre-Pompidou.jpg",
+            "url": "/bestanden/images/Centre-Pompidou.jpg",
+            "type": "images",
+            "size": 165029,
+            "formattedSize": "161.2 KB"
+        },
+        {
+            "name": "Champs-Elysees.jpg",
+            "url": "/bestanden/images/Champs-Elysees.jpg",
+            "type": "images",
+            "size": 300599,
+            "formattedSize": "293.6 KB"
+        },
+        {
+            "name": "GrandPalais.jpg",
+            "url": "/bestanden/images/GrandPalais.jpg",
+            "type": "images",
+            "size": 87172,
+            "formattedSize": "85.1 KB"
+        },
+        {
+            "name": "Hotel-des-Invalides.jpg",
+            "url": "/bestanden/images/Hotel-des-Invalides.jpg",
+            "type": "images",
+            "size": 69625,
+            "formattedSize": "68.0 KB"
+        },
+        {
+            "name": "Jardin_du_Luxembourg.jpg",
+            "url": "/bestanden/images/Jardin_du_Luxembourg.jpg",
+            "type": "images",
+            "size": 81090,
+            "formattedSize": "79.2 KB"
+        },
+        {
+            "name": "JardinsVersailles.jpg",
+            "url": "/bestanden/images/JardinsVersailles.jpg",
+            "type": "images",
+            "size": 220884,
+            "formattedSize": "215.7 KB"
+        },
+        {
+            "name": "Le_Pantheon.jpg",
+            "url": "/bestanden/images/Le_Pantheon.jpg",
+            "type": "images",
+            "size": 155111,
+            "formattedSize": "151.5 KB"
+        },
+        {
+            "name": "Louvre_pyramide.jpg",
+            "url": "/bestanden/images/Louvre_pyramide.jpg",
+            "type": "images",
+            "size": 141474,
+            "formattedSize": "138.2 KB"
+        },
+        {
+            "name": "Moulin_rouge.jpg",
+            "url": "/bestanden/images/Moulin_rouge.jpg",
+            "type": "images",
+            "size": 137436,
+            "formattedSize": "134.2 KB"
+        },
+        {
+            "name": "NotreDameDeParis.jpg",
+            "url": "/bestanden/images/NotreDameDeParis.jpg",
+            "type": "images",
+            "size": 334086,
+            "formattedSize": "326.3 KB"
+        },
+        {
+            "name": "Sacre_Coeur.JPG",
+            "url": "/bestanden/images/Sacre_Coeur.JPG",
+            "type": "images",
+            "size": 191740,
+            "formattedSize": "187.2 KB"
+        },
+        {
+            "name": "Tour_Eiffel.jpg",
+            "url": "/bestanden/images/Tour_Eiffel.jpg",
+            "type": "images",
+            "size": 338718,
+            "formattedSize": "330.8 KB"
+        },
+        {
+            "name": "Tuilerie.jpg",
+            "url": "/bestanden/images/Tuilerie.jpg",
+            "type": "images",
+            "size": 571400,
+            "formattedSize": "558.0 KB"
+        },
+        {
+            "name": "Versailles_Palace.jpg",
+            "url": "/bestanden/images/Versailles_Palace.jpg",
+            "type": "images",
+            "size": 135733,
+            "formattedSize": "132.6 KB"
+        },
+        {
+            "name": "louvre.jpeg",
+            "url": "/bestanden/images/louvre.jpeg",
+            "type": "images",
+            "size": 39509,
+            "formattedSize": "38.6 KB"
+        }
+    ],
+    "audio": [
+        {
+            "name": "JardinsVersailles.mp3",
+            "url": "/bestanden/audio/JardinsVersailles.mp3",
+            "type": "audio",
+            "size": 213806,
+            "formattedSize": "208.8 KB"
+        },
+        {
+            "name": "arcDeTriomphe.mp3",
+            "url": "/bestanden/audio/arcDeTriomphe.mp3",
+            "type": "audio",
+            "size": 348443,
+            "formattedSize": "340.3 KB"
+        },
+        {
+            "name": "centrePompidou.mp3",
+            "url": "/bestanden/audio/centrePompidou.mp3",
+            "type": "audio",
+            "size": 304885,
+            "formattedSize": "297.7 KB"
+        },
+        {
+            "name": "champsElysees.mp3",
+            "url": "/bestanden/audio/champsElysees.mp3",
+            "type": "audio",
+            "size": 293363,
+            "formattedSize": "286.5 KB"
+        },
+        {
+            "name": "eiffeltoren.mp3",
+            "url": "/bestanden/audio/eiffeltoren.mp3",
+            "type": "audio",
+            "size": 528080,
+            "formattedSize": "515.7 KB"
+        },
+        {
+            "name": "grandPalais.mp3",
+            "url": "/bestanden/audio/grandPalais.mp3",
+            "type": "audio",
+            "size": 398841,
+            "formattedSize": "389.5 KB"
+        },
+        {
+            "name": "hotelInvalides.mp3",
+            "url": "/bestanden/audio/hotelInvalides.mp3",
+            "type": "audio",
+            "size": 407844,
+            "formattedSize": "398.3 KB"
+        },
+        {
+            "name": "jardinLuxembourg.mp3",
+            "url": "/bestanden/audio/jardinLuxembourg.mp3",
+            "type": "audio",
+            "size": 250886,
+            "formattedSize": "245.0 KB"
+        },
+        {
+            "name": "louvre.mp3",
+            "url": "/bestanden/audio/louvre.mp3",
+            "type": "audio",
+            "size": 329717,
+            "formattedSize": "322.0 KB"
+        },
+        {
+            "name": "moulinRouge.mp3",
+            "url": "/bestanden/audio/moulinRouge.mp3",
+            "type": "audio",
+            "size": 276441,
+            "formattedSize": "270.0 KB"
+        },
+        {
+            "name": "notreDame.mp3",
+            "url": "/bestanden/audio/notreDame.mp3",
+            "type": "audio",
+            "size": 264919,
+            "formattedSize": "258.7 KB"
+        },
+        {
+            "name": "pantheon.mp3",
+            "url": "/bestanden/audio/pantheon.mp3",
+            "type": "audio",
+            "size": 308478,
+            "formattedSize": "301.2 KB"
+        },
+        {
+            "name": "pyramideLouvre.mp3",
+            "url": "/bestanden/audio/pyramideLouvre.mp3",
+            "type": "audio",
+            "size": 206964,
+            "formattedSize": "202.1 KB"
+        },
+        {
+            "name": "sacreCoeur.mp3",
+            "url": "/bestanden/audio/sacreCoeur.mp3",
+            "type": "audio",
+            "size": 311000,
+            "formattedSize": "303.7 KB"
+        },
+        {
+            "name": "tulerie.mp3",
+            "url": "/bestanden/audio/tulerie.mp3",
+            "type": "audio",
+            "size": 454638,
+            "formattedSize": "444.0 KB"
+        },
+        {
+            "name": "versailles.mp3",
+            "url": "/bestanden/audio/versailles.mp3",
+            "type": "audio",
+            "size": 259160,
+            "formattedSize": "253.1 KB"
+        }
+    ]
+}
