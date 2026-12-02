@@ -1,5 +1,6 @@
 const imageList = document.getElementById("image-list");
 const audioList = document.getElementById("audio-list");
+const textList = document.getElementById("text-list");
 
 const searchInput = document.getElementById("search-input");
 const fileCount = document.getElementById("file-count");
@@ -24,7 +25,8 @@ async function loadFiles() {
 
         allFiles = [
             ...files.images,
-            ...files.audio
+            ...files.audio,
+            ...(files.texts || [])
         ];
 
         displayFiles();
@@ -53,12 +55,15 @@ function displayFiles() {
 
     imageList.innerHTML = "";
     audioList.innerHTML = "";
+    textList.innerHTML = "";
 
     const images = filteredFiles.filter(file => file.type === "images");
     const audio = filteredFiles.filter(file => file.type === "audio");
+    const texts = filteredFiles.filter(file => file.type === "texts");
 
     images.forEach(displayImage);
     audio.forEach(displayAudio);
+    texts.forEach(displayText);
 
     fileCount.textContent = `${filteredFiles.length} bestanden`;
 
@@ -67,6 +72,7 @@ function displayFiles() {
     libraryTitle.textContent =
         currentFilter === "images" ? "Afbeeldingen" :
         currentFilter === "audio" ? "Geluidsbestanden" :
+        currentFilter === "texts" ? "Tekstfragmenten" :
         "Alle bestanden";
 }
 
@@ -133,6 +139,66 @@ function displayAudio(file) {
 }
 
 
+function displayText(file) {
+
+    const card = document.createElement("article");
+    card.className = "text-card";
+
+    const title = document.createElement("h3");
+    title.textContent = file.name;
+
+    const size = document.createElement("span");
+    size.className = "file-size";
+    size.textContent = file.formattedSize;
+
+    const previewButton = document.createElement("button");
+    previewButton.className = "copy-link";
+    previewButton.textContent = "Bekijk tekst";
+
+    const preview = document.createElement("pre");
+    preview.className = "text-preview";
+    preview.hidden = true;
+
+    previewButton.addEventListener("click", async () => {
+
+        if (preview.hidden) {
+
+            if (!preview.textContent) {
+                try {
+                    const response = await fetch(file.url);
+
+                    if (!response.ok) {
+                        throw new Error("Tekstbestand kon niet worden geladen.");
+                    }
+
+                    preview.textContent = await response.text();
+
+                } catch (error) {
+                    console.error(error);
+                    preview.textContent = "De tekst kon niet worden geladen.";
+                }
+            }
+
+            preview.hidden = false;
+            previewButton.textContent = "Verberg tekst";
+
+        } else {
+
+            preview.hidden = true;
+            previewButton.textContent = "Bekijk tekst";
+        }
+    });
+
+    const link = createDownloadLink(file);
+    const copyUrl = createCopyButton(file, "url");
+    const copyHtml = createCopyButton(file, "html");
+
+    card.append(title, size, previewButton, link, copyUrl, copyHtml, preview);
+
+    textList.append(card);
+}
+
+
 function createDownloadLink(file) {
 
     const link = document.createElement("a");
@@ -146,10 +212,19 @@ function createDownloadLink(file) {
 }
 
 
+function escapeHtml(text) {
+
+    return text
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+}
+
 
 async function copyText(text) {
 
-    // Methode 1: Moderne Clipboard API
     if (navigator.clipboard &&
         navigator.clipboard.writeText) {
 
@@ -161,7 +236,6 @@ async function copyText(text) {
         }
     }
 
-    // Methode 2: Alternatieve kopieermethode
     const textarea = document.createElement("textarea");
 
     textarea.value = text;
@@ -226,6 +300,28 @@ function createCopyButton(file, format) {
                 `</audio>`;
         }
 
+        if (format === "html" && file.type === "texts") {
+
+            try {
+                const response = await fetch(file.url);
+
+                if (!response.ok) {
+                    throw new Error("Tekstbestand kon niet worden geladen.");
+                }
+
+                const content = await response.text();
+                const safeContent = escapeHtml(content)
+                    .replace(/\r?\n/g, "<br>\n");
+
+                textToCopy = `<p>\n${safeContent}\n</p>`;
+
+            } catch (error) {
+                console.error(error);
+                button.textContent = "Kopiëren mislukt";
+                return;
+            }
+        }
+
         try {
 
             await copyText(textToCopy);
@@ -250,6 +346,7 @@ function createCopyButton(file, format) {
 
     return button;
 }
+
 
 // Zoekfunctie
 searchInput.addEventListener("input", displayFiles);

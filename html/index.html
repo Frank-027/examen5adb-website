@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="nl">
 
@@ -25,8 +26,8 @@
         <section class="intro">
             <h2>Examenmateriaal</h2>
             <p>
-                Hier vind je de afbeeldingen en geluidsbestanden
-                die je tijdens het examen mag gebruiken.
+                Hier vind je afbeeldingen, geluidsbestanden
+                en tekstfragmenten die je tijdens het examen mag gebruiken.
             </p>
         </section>
 
@@ -40,6 +41,7 @@
             >
 
             <div class="filter-buttons">
+
                 <button class="filter-button active" data-filter="all">
                     Alles
                 </button>
@@ -51,6 +53,11 @@
                 <button class="filter-button" data-filter="audio">
                     Audio
                 </button>
+
+                <button class="filter-button" data-filter="texts">
+                    Tekstfragmenten
+                </button>
+
             </div>
 
         </section>
@@ -63,7 +70,10 @@
             </div>
 
             <div id="image-list" class="image-grid"></div>
+
             <div id="audio-list" class="audio-list"></div>
+
+            <div id="text-list" class="text-list"></div>
 
             <p id="no-results" class="no-results" hidden>
                 Geen bestanden gevonden.

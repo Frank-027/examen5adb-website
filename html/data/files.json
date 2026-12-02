@@ -226,5 +226,231 @@
             "size": 259160,
             "formattedSize": "253.1 KB"
         }
+    ],
+    "texts": [
+        {
+            "name": "arc_de_triomphe_extra.txt",
+            "url": "/bestanden/texts/arc_de_triomphe_extra.txt",
+            "type": "texts",
+            "size": 330,
+            "formattedSize": "0.3 KB"
+        },
+        {
+            "name": "arc_de_triomphe_intro.txt",
+            "url": "/bestanden/texts/arc_de_triomphe_intro.txt",
+            "type": "texts",
+            "size": 351,
+            "formattedSize": "0.3 KB"
+        },
+        {
+            "name": "centre_pompidou_extra.txt",
+            "url": "/bestanden/texts/centre_pompidou_extra.txt",
+            "type": "texts",
+            "size": 380,
+            "formattedSize": "0.4 KB"
+        },
+        {
+            "name": "centre_pompidou_intro.txt",
+            "url": "/bestanden/texts/centre_pompidou_intro.txt",
+            "type": "texts",
+            "size": 403,
+            "formattedSize": "0.4 KB"
+        },
+        {
+            "name": "champs_elysees_extra.txt",
+            "url": "/bestanden/texts/champs_elysees_extra.txt",
+            "type": "texts",
+            "size": 328,
+            "formattedSize": "0.3 KB"
+        },
+        {
+            "name": "champs_elysees_intro.txt",
+            "url": "/bestanden/texts/champs_elysees_intro.txt",
+            "type": "texts",
+            "size": 303,
+            "formattedSize": "0.3 KB"
+        },
+        {
+            "name": "chateau_de_versailles_extra.txt",
+            "url": "/bestanden/texts/chateau_de_versailles_extra.txt",
+            "type": "texts",
+            "size": 413,
+            "formattedSize": "0.4 KB"
+        },
+        {
+            "name": "chateau_de_versailles_intro.txt",
+            "url": "/bestanden/texts/chateau_de_versailles_intro.txt",
+            "type": "texts",
+            "size": 381,
+            "formattedSize": "0.4 KB"
+        },
+        {
+            "name": "eiffeltoren_extra.txt",
+            "url": "/bestanden/texts/eiffeltoren_extra.txt",
+            "type": "texts",
+            "size": 304,
+            "formattedSize": "0.3 KB"
+        },
+        {
+            "name": "eiffeltoren_intro.txt",
+            "url": "/bestanden/texts/eiffeltoren_intro.txt",
+            "type": "texts",
+            "size": 373,
+            "formattedSize": "0.4 KB"
+        },
+        {
+            "name": "grand_palais_extra.txt",
+            "url": "/bestanden/texts/grand_palais_extra.txt",
+            "type": "texts",
+            "size": 335,
+            "formattedSize": "0.3 KB"
+        },
+        {
+            "name": "grand_palais_intro.txt",
+            "url": "/bestanden/texts/grand_palais_intro.txt",
+            "type": "texts",
+            "size": 325,
+            "formattedSize": "0.3 KB"
+        },
+        {
+            "name": "hotel_des_invalides_extra.txt",
+            "url": "/bestanden/texts/hotel_des_invalides_extra.txt",
+            "type": "texts",
+            "size": 340,
+            "formattedSize": "0.3 KB"
+        },
+        {
+            "name": "hotel_des_invalides_intro.txt",
+            "url": "/bestanden/texts/hotel_des_invalides_intro.txt",
+            "type": "texts",
+            "size": 421,
+            "formattedSize": "0.4 KB"
+        },
+        {
+            "name": "jardin_des_tuileries_extra.txt",
+            "url": "/bestanden/texts/jardin_des_tuileries_extra.txt",
+            "type": "texts",
+            "size": 374,
+            "formattedSize": "0.4 KB"
+        },
+        {
+            "name": "jardin_des_tuileries_intro.txt",
+            "url": "/bestanden/texts/jardin_des_tuileries_intro.txt",
+            "type": "texts",
+            "size": 381,
+            "formattedSize": "0.4 KB"
+        },
+        {
+            "name": "jardin_du_luxembourg_extra.txt",
+            "url": "/bestanden/texts/jardin_du_luxembourg_extra.txt",
+            "type": "texts",
+            "size": 330,
+            "formattedSize": "0.3 KB"
+        },
+        {
+            "name": "jardin_du_luxembourg_intro.txt",
+            "url": "/bestanden/texts/jardin_du_luxembourg_intro.txt",
+            "type": "texts",
+            "size": 374,
+            "formattedSize": "0.4 KB"
+        },
+        {
+            "name": "jardins_de_versailles_extra.txt",
+            "url": "/bestanden/texts/jardins_de_versailles_extra.txt",
+            "type": "texts",
+            "size": 329,
+            "formattedSize": "0.3 KB"
+        },
+        {
+            "name": "jardins_de_versailles_intro.txt",
+            "url": "/bestanden/texts/jardins_de_versailles_intro.txt",
+            "type": "texts",
+            "size": 384,
+            "formattedSize": "0.4 KB"
+        },
+        {
+            "name": "louvre_museum_extra.txt",
+            "url": "/bestanden/texts/louvre_museum_extra.txt",
+            "type": "texts",
+            "size": 332,
+            "formattedSize": "0.3 KB"
+        },
+        {
+            "name": "louvre_museum_intro.txt",
+            "url": "/bestanden/texts/louvre_museum_intro.txt",
+            "type": "texts",
+            "size": 378,
+            "formattedSize": "0.4 KB"
+        },
+        {
+            "name": "louvre_piramide_extra.txt",
+            "url": "/bestanden/texts/louvre_piramide_extra.txt",
+            "type": "texts",
+            "size": 360,
+            "formattedSize": "0.4 KB"
+        },
+        {
+            "name": "louvre_piramide_intro.txt",
+            "url": "/bestanden/texts/louvre_piramide_intro.txt",
+            "type": "texts",
+            "size": 376,
+            "formattedSize": "0.4 KB"
+        },
+        {
+            "name": "moulin_rouge_extra.txt",
+            "url": "/bestanden/texts/moulin_rouge_extra.txt",
+            "type": "texts",
+            "size": 334,
+            "formattedSize": "0.3 KB"
+        },
+        {
+            "name": "moulin_rouge_intro.txt",
+            "url": "/bestanden/texts/moulin_rouge_intro.txt",
+            "type": "texts",
+            "size": 320,
+            "formattedSize": "0.3 KB"
+        },
+        {
+            "name": "notre_dame_extra.txt",
+            "url": "/bestanden/texts/notre_dame_extra.txt",
+            "type": "texts",
+            "size": 347,
+            "formattedSize": "0.3 KB"
+        },
+        {
+            "name": "notre_dame_intro.txt",
+            "url": "/bestanden/texts/notre_dame_intro.txt",
+            "type": "texts",
+            "size": 336,
+            "formattedSize": "0.3 KB"
+        },
+        {
+            "name": "pantheon_extra.txt",
+            "url": "/bestanden/texts/pantheon_extra.txt",
+            "type": "texts",
+            "size": 327,
+            "formattedSize": "0.3 KB"
+        },
+        {
+            "name": "pantheon_intro.txt",
+            "url": "/bestanden/texts/pantheon_intro.txt",
+            "type": "texts",
+            "size": 332,
+            "formattedSize": "0.3 KB"
+        },
+        {
+            "name": "sacre_coeur_extra.txt",
+            "url": "/bestanden/texts/sacre_coeur_extra.txt",
+            "type": "texts",
+            "size": 336,
+            "formattedSize": "0.3 KB"
+        },
+        {
+            "name": "sacre_coeur_intro.txt",
+            "url": "/bestanden/texts/sacre_coeur_intro.txt",
+            "type": "texts",
+            "size": 317,
+            "formattedSize": "0.3 KB"
+        }
     ]
 }
